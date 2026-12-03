@@ -1,0 +1,12 @@
+# Ronde 3: ronde 2 plus 7 achtergrondfoto's (lege labelbestanden).
+# Zet dit bestand in dataset/gelabeld/. Zonder 'path' gebruikt Ultralytics de map van dit bestand als basis.
+train:
+  - autosplit_train.txt
+  - ../ronde2_gelabeld/images
+  - ../ronde3_achtergrond/images
+val: autosplit_val.txt
+test: autosplit_test.txt
+
+names:
+  0: airpods
+  1: mok

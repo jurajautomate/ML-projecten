@@ -1,0 +1,16 @@
+# Jupyter en Python
+.ipynb_checkpoints/
+__pycache__/
+
+# macOS
+.DS_Store
+
+# Volledige dataset (niet openbaar, alleen dataset_voorbeeld/ zit in de repo)
+dataset/
+
+# Basismodel: Ultralytics downloadt dit zelf
+yolo26n.pt
+
+# Nieuwe trainresultaten: alleen de bestanden die nu in runs/ staan horen in de repo
+runs/detect/*/weights/last.pt
+runs/detect/*/*.jpg

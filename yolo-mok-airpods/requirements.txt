@@ -1,0 +1,5 @@
+# Getest met Python 3.12 en ultralytics 8.4.173 (YOLO26 heeft een recente versie nodig)
+ultralytics>=8.4.173,<9.0
+opencv-python>=4.10,<5.0
+ipython>=8.0
+jupyter>=1.0

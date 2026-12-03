@@ -1,0 +1,11 @@
+# Data en grote tussenbestanden
+data/
+*.csv
+*.npy
+
+# Python / Jupyter / macOS
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store

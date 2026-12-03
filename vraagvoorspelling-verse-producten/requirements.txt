@@ -1,0 +1,7 @@
+# Getest met Python 3.12 (voor 01 en 03; voor 02-neuraal-netwerk.ipynb is daarnaast tensorflow/keras nodig)
+numpy>=2.0,<3.0
+pandas>=2.2,<4.0
+matplotlib>=3.9,<4.0
+scikit-learn>=1.5,<2.0
+xgboost>=2.1,<4.0
+jupyter>=1.0
